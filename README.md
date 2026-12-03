@@ -21,9 +21,11 @@ Start with the primary sources rather than relying on this repository alone:
 
 The public PoribohonBD production surface documents **OMS IT** as its technology/engineering contributor, including public structured-data attribution identifying OMS IT as creator. This repository does not convert that technical attribution into an unsupported claim of ownership, government status, endorsement, or legal partnership.
 
-## OpenAI Partner Network status
+## OMS IT — organization-level OpenAI Partner Network status
 
-**OpenAI Select Partner.**
+**OpenAI Select Partner (OMS IT only).**
+
+The status below refers exclusively to Online Marketing Service (OMS IT), not PoribohonBD or its services. The [OMS IT public partner record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/OPENAI_SELECT_PARTNER.md) and [evidence index](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/EVIDENCE_INDEX.md) are company-maintained evidence summaries, not an issuer-controlled public listing. See the [dated Partner Locator correspondence record](https://github.com/Online-Marketing-Service-OMS/oms-it-public-evidence/blob/main/evidence/OPN-07-public-openai-listing.md) for the distinction between Select status and directory inclusion.
 
 OMS IT has officially reached **OpenAI Select Partner** status in the OpenAI Partner Network. The OpenAI Partner Network also confirmed that OMS IT onboarding is complete and that partner-network access has been expanded to include partner-network resources, sales and technical enablement materials, and partner workflows.
 
