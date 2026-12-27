@@ -15,9 +15,9 @@ This page provides a simple public map of the verified properties referenced aro
 ### OMS IT
 - Website: https://omsitbd.com/
 - GitHub organization: https://github.com/oms-organization
-- LinkedIn: https://www.linkedin.com/in/omsitbd/
+- Official OMS IT YouTube: https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA
 
-PoribohonBD's public structured data and provenance surface identify OMS IT in a technology/creator context. This repository does not extend that evidence into unsupported legal or ownership claims. The LinkedIn URL above is an OMS IT public channel, not a PoribohonBD social identity.
+PoribohonBD's public structured data and provenance surface identify OMS IT in a technology/creator context. This repository does not extend that evidence into unsupported legal or ownership claims. The OMS IT YouTube URL above is a corporate channel, not a PoribohonBD social identity.
 
 ## Founder / Technology Leadership credential evidence
 
