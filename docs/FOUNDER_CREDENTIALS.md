@@ -20,7 +20,7 @@ For complete credential and verification evidence, use the authoritative first-p
 
 **OMS IT:** https://omsitbd.com/
 
-**Founder LinkedIn:** https://www.linkedin.com/in/omsitbd/
+**Founder Facebook:** https://www.facebook.com/Mahadi.Verifiedofc
 
 ## Relationship to PoribohonBD
 
@@ -40,4 +40,4 @@ Where public production evidence identifies OMS IT as the technology/engineering
 - PoribohonBD: https://poribohonbd.com/
 - PoribohonBD Provenance: https://poribohonbd.com/provenance
 - OMS IT: https://omsitbd.com/
-- OMS IT LinkedIn: https://www.linkedin.com/in/omsitbd/
+- OMS IT official YouTube: https://www.youtube.com/channel/UCJqYHKWN6znA3ABOAgprKcA
